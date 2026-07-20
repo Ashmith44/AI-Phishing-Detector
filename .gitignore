@@ -1,0 +1,30 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Data & Models (Never push large datasets or models to GitHub directly)
+data/raw/*
+data/processed/*
+models/*.pkl
+models/*.h5
+models/*.joblib
+!data/.keep
+!models/.keep
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# Frontend
+node_modules/
+build/

@@ -1,0 +1,32 @@
+# Backend & API
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+
+# Machine Learning & Data Science
+numpy
+pandas
+scikit-learn
+xgboost
+lightgbm
+
+
+# NLP
+nltk
+spacy
+
+
+# Explainable AI
+shap
+lime
+
+# Visualization & Dashboard
+streamlit
+matplotlib
+seaborn
+plotly
+
+# Utilities
+python-multipart
+pytest
